@@ -11,4 +11,4 @@ credits: true
 
 testing testing
 
-{% include feature/./objects/pdf.html objectid="q017" width="50" %}
+{% include feature/pdf.html objectid="q017" width="50" %}
