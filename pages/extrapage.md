@@ -1,5 +1,5 @@
 title: Extra Page
 layout: about
-permalink: /extrapage.html
+permalink: /about/extrapage.html
 
 testing testing
