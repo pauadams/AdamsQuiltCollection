@@ -11,4 +11,7 @@ credits: true
 
 testing testing
 
+The collection provides a unique opportunity to examine her work from her early stages of learning, through the development of her expertise of modern quilting techniques and personalization of her own artistic style.
+
+
 {% include feature/pdf.html objectid="./objects/q014.pdf" width="50" %}
