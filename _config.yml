@@ -22,10 +22,10 @@ source-code: https://github.com/CollectionBuilder/collectionbuilder-gh
 # title of site appears in banner
 title: Adams Family Quilt Collection
 # tagline, a short phrase that will appear throughout the site in the top banner
-tagline: an insight into family history through
+tagline: A Uniquely Personal Viewpoint on Modern Quilting in the Midwestern US.
 # description appears in meta tags and other locations
 # this description might appear in search result lists, keep around 160 characters max
-description: "CollectionBuilder-GH is a template for creating small digital collection exhibits on GitHub Pages designed for teaching digital library skills"
+description: "The Adams Family Quilt Collection features a variety of quilted objects all made by Virginia Adams during her time living in Fort Atkinson, Wisconsin. The collection provides a unique opportunity to examine her work from her early stages of learning, through the development of her expertise of modern quilting techniques and personalization of her own artistic style."
 # creator of the digital collection, to appear in meta tags; we typically use our GitHub usernames but feel free to just use your name
 author: CollectionBuilder
 
