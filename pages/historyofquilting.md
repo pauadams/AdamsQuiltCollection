@@ -9,15 +9,15 @@ credits: true
 ---
 
 
-##What is Quilting?
+## What is Quilting?
 
 According to the Victoria and Albert Museum, quilting is a method of stitching layers of material together in order to form a variety of different objects, both practical or decorative. Usually this requires a layer of padding encased in two layers of fabric that are all securely fastened together with decorative stitch work in the form of a pattern or design. Historically quilts were used bedcovers but over time have expanded to be used for decor, garments, and many other use cases. 
 
-#Quilting in the US
+# Quilting in the US
 
 Quilting was brought to the United States from Europe and over time with the development of American Textile Industry quilting in the United States started to deviate from previous practices as it evolved with new technology. Such technology includes industrial weaving, the development of synthetic dyes, and fabric printing, which drastically influenced the art of quilting in the United States, allowing quilters to spend more time creating intricate piecework and designs. 
 
-#Modern Quilting
+# Modern Quilting
 
 However, technology is still developing and continually reducing the amount of tie and effort making a quilt can take. Advanced technology also encourages innovation in what can be quilted, allowing modern creators to come up with new and exciting ways to keep incorporating quilted items into our everyday lives. 
 
