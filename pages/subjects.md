@@ -13,6 +13,3 @@ cloud-fields: site.data.theme.subjects-fields
 Use this word cloud visualization to browse terms and subjects.
 Word size is determined by frequency and all words link to a corresponding collection search.
 
-# Browse Colors
-
-{% include feature/cloud.html fields="subject;colorscheme" min=2 %}
