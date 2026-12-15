@@ -22,8 +22,6 @@ credits: true
 
 ## About the Quilter
 
-
-
   This collection features the work of creator Virginia Adams, who has been surrounded by quilting for the majority of her life. Having been exposed to quilting through her mother, who solely handmade her quilts, Virginia now continues this family tradition alongside her daughter, Cathy Naber, and grandchildren. Virginia's artistic work is largely inspired by family, and most items in the collection reflect this as they are either tied to family celebrations for particular holidays, special events, or were gifts passed onto members in her extended family. As Virginia celebrates more years of quilting she also continues to innovate and incorporates a variety of technology to aid her during the quilting process.  
 
 
@@ -31,6 +29,7 @@ credits: true
 
 
 
+## About CollectionBuilder
 
 This site is generated using [CollectionBuilder-GH](https://collectionbuilding.github.io/gh/), a project to create a free and simple digital collection using [GitHub Pages](https://pages.github.com/) from: 
 
@@ -41,5 +40,3 @@ The template repository features four objects from the University of Idaho Libra
 
 For full details of creating your own collection site, visit [CollectionBuilder Documentation](https://collectionbuilder.github.io/cb-docs/)!
 
-
-{% include cb/about_the_about.md %} 
