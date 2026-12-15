@@ -1,0 +1,40 @@
+Field Name,Dublin Core Mapping,Definition,Obligation,Cardinality,Vocabulary,Context Guideline,Context Guideline Links,Example
+objectid,Identifier,A unique identification code for the item ,Required,1,Identifier,q###,CollectionBuilder,q001
+filename,Source,The full name (including extension) of the items visual file ,Required ,1,None,use the item's object_id as the file name and include the appropriate file type at the end; object_id.file; Reference CollectionBuilder field format ,CollectionBuilder,q001.tif
+youtubeid,,,,,,,,
+vimeoid,,,,,,,,
+title,Title,Title of piece as decided by the quilter,Required,1,None,"Use Quilters title, else use pattern title, else do not make up a title if there is none - leave blank",,The Charming Tote
+creator,Creator,Quilter/Creator of the item's full preferred name,Recommended,1-many,None,"Lastname, Firstname; Lastname, Firstname; etc.; Reference CollectionBuilder's field format",CollectionBuilder,"Adams, Virginia"
+date,Date,A point or period of time associated with the completion of the quilted item in question. ,Recomended,1,Date ,"YYYY-MM-DD; for incomplete dates only include the information available; use the year YYYY, or the year and month YYYY-MM if missing month and day information; Reference datetime formatting rules from the Worldwide Web Consortium (linked)",https://www.w3.org/TR/NOTE-datetime,(2024-03-06)
+dimensions,Type,Size dimensions of object in centimeters,Required,1,Numbers,Length x Height (x Width if applicable) cm,,27.94 x 31.75 x 37.62 cm
+description,Description,"Describe the item relevant quilt information such as the  fabric patterns, patchwork motifs, batting, backing, location of label, etc.",Required ,0-1,None,describe in 2-3 full sentences,,Shoulder bag featuring brown and black paisley patterned fabric with medium brown accent fabric lining the top of the body of the bag. Label located on the interior of bag at the upper side sem on one side of the bag body. Pattern no longer sold.
+type,Type,"Type of object (Free text - ex. bag, throw, blanket, etc.)",Required,1,"Collection specific vocabulary from the following list: bag, blanket, throw, container sleeve, pillowcase, table runner, tapestry, sewing kit",Select one term from the collection specific vocabulary to be the descriptor of the item's function,,Bag
+pattern ,Relation,Pattern name and link if available,Recommended,0-1,None,Title of pattern else leave blank,,Charming Tote
+patternmaker,Contributor,Patternmaker name if available,Recommended,0-many,None,Name of author else leave blank; reference CollectionBuilder creator field format for names,CollectionBuilder,Sallie Tomato
+fibertype,Type,"If known include information about what kind of fabric, batting, thread, etc.",Recommended,0-many,"Collection specific vocabulary from the following list (cotton, silk, fleece, polyester)",Select one or more terms from the collection specific vocabulary to be the descriptor of the different fabrics incorporated in the item. Seperate them using semicolons,,"""Cotton"" or ""Silk; Polyester"""
+colorscheme,Type,Primary colors featured in the item,Required ,1,"None; try to remain as basic level with color names as possible (red, orange, yellow, etc.)",List one or more color terms in reference to the main colors of the quilted item. Terms should be seperated with a semicolon and this field should be limited to a maximum of 5 terms,,Brown; Black
+quiltmotifs,Type,Primary design featured in the decorative stitching pattern to bind fabric layers together ,Recommended,1,None; try to remain as basic as possible and choosing a descriptor most similar to the visual appearance of the design,List one or more terms in reference to the appearance of the quilt motif's pattern. Terms should be as basic as possible and choosing a descriptor most similar to the visual appearance of the design. Terms should be seperated with a semicolon and this field should be limited to a maximum of 5 terms.,,Floral; Featherlike
+blockpattern,Type,Primary patchwork pattern featured in repeated blocks (square units) throughout the piece ,Recommended,0-many,"Number according to reference the Encyclopedia of Pieced Quilt Patterns by Barbara Brackman, else if not found leave blank",Number ,,3162
+fabricdesign,Type,"Description of the repeating patterns or design printed/weaved into the fabric. whether it is one large panel with imagery, or a solid color",Required,1-many,"Controlled Vocabulary (solid, panel, or pattern)",Select one of the terms from the list which best describes the type of fabric that compose the item. Terms should be seperated with a semicolon and this field should be limited to a maximum of 5 terms.,Quilt Index,Solid; Pattern
+subject,Subject,"Description of the visual designs that are printed, weaved, stitched, or pieced into the construction of the item.",Required,1-many,Free text ,Select singular nouns seperated by semicolons if multiple terms are used (noun; noun; etc.). Terms should be seperated with a semicolon and this field should be limited to a maximum of 5 terms.,CollectionBuilder,dog; cat; farm
+format,Format,Description of the type of object as well as the items files type ,Required,1,use CollectionBuilder format vocabulary,Follow CollectionBuilder format: type of media / file type,CollectionBuilder,image/jpeg
+location,Coverage,The geographic location that the item was made or finished at,Required ,1-many,None,"List as much information about the location as is available or is as needed to identify the unique location starting from the name of the city, and then expanding to state/province,  and country as needed using commas between each and a semicolon between each new location: city, state/province, country ; city, state ; etc.",,"Fort Atkinson, Wisconsin, US"
+longitude,Coverage,The value of the longitude coordinate for the location the item was made.,Recommended,1,use CollectionBuilder format vocabulary; Number,Follow standard format: (+/-) ###.######,,46.731643
+latitude,Coverage,The value of the latitude coordinate for the location the item was made.,Recommended,1,use CollectionBuilder format vocabulary; Number,Follow standard format: (+/-) ###.######,,-117.123123
+rights,Rights,A rights statement describing information about rights held in and over the object,Recommended,1,"Free text, one or two sentences explaining the nature of the rights of this objec",List as much information about the rights that apply to the object as known in brief sentences. Refence rightsstatements.org for more information.,https://rightsstatements.org/page/1.0/?language=en,"Educational use includes non-commercial use of text and images in materials for teaching and research purposes. Digital reproduction rights granted by the University of Idaho Library. For other uses beyond free use, please contact University of Idaho Library Special Collections and Archives Department."
+rightsstatement,Rights,"This field is a standardized rights statement, designated in the form of a URI. ",Recommended,1,Controlled Vocabulary based on the types of licences available as listed at the Creative Commons website (linked).,It should be presented as a creativecommons.org URI or a rightsstatements.org URI.,https://creativecommons.org/cc-licenses/,
+notes,Decription,"Relevant information to the item pertaining to it's history, creation, or purpose",Optional,1,Free text ,1-3 Full length sentences ,,"This item was made a birthday gift to Virginia's son, Jeffery Adams "
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
+,,,,,,,,
