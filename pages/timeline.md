@@ -1,8 +1,11 @@
 ---
-title: Timeline
-layout: timeline
-permalink: /timeline.html
-# a timeline visualization will be added below the content in this file
+title: MAP
+layout: about
+permalink: /MAP.html
+# a pdf of my metadata application profile
 ---
 
-## Collection Timeline
+## Metadata Application Profile
+
+
+{% include feature/pdf.html objectid="./objects/MAP_PAdams.pdf" %}
