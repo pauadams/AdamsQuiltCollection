@@ -22,7 +22,7 @@ credits: true
 
 ## About the Quilter
 
-<img align="left" img src= "objects/VirginiaAdams.jpg" width="250" height="325" alt="image" />
+<img align="left" img src= "/objects/VirigniaAdams.jpg" width="250" height="325" alt="image" />
   This collection features the work of creator Virginia Adams, who has been surrounded by quilting for the majority of her life. Having been exposed to quilting through her mother, who solely handmade her quilts, Virginia now continues this family tradition alongside her daughter, Cathy Naber, and grandchildren. Virginia's artistic work is largely inspired by family, and most items in the collection reflect this as they are either tied to family celebrations for particular holidays, special events, or were gifts passed onto members in her extended family. As Virginia celebrates more years of quilting she also continues to innovate and incorporates a variety of technology to aid her during the quilting process.  
 
 
