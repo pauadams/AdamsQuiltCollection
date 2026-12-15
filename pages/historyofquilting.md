@@ -30,7 +30,7 @@ However with continued dedication, exploration, and accessibility to newer techn
 
 {% include feature/pdf.html objectid="./objects/q016.pdf" width="50" %}
 
-With this in mind, we invite and encourage the exploration and examination of this collection as a visual record of the advancement of quilting technology and what this allows a quilter to accomplish.
+With this in mind, we invite and encourage the exploration and examination of this collection as a visual record of the advancement of quilting technology and what this allows a quilter to accomplish using the complexity of the patterns as a gauge for how old a piece is in place of date.
 
 Citations
 
