@@ -4,6 +4,10 @@ creator,Creator,
 date,Date Created,
 description,Description,
 subject,Subjects,true
+fibertype,Fiber Type, 
+blockpattern, Block Pattern,
+colorscheme, Colors,
+dimensions, Dimensions,
 location,Location
 latitude,Latitude
 longitude,Longitude
