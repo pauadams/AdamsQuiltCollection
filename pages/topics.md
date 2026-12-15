@@ -11,9 +11,9 @@ permalink: /topics.html
 ## Browse Other Topics
 
 # Colors
-{% include feature/cloud.html fields="subject;colorscheme" min=2 %}
+{% include feature/cloud.html fields="colorscheme" min=2 %}
 
 # Type
-{% include feature/cloud.html fields="subject;type" min=2 %}
+{% include feature/cloud.html fields="type" min=2 %}
 
 
