@@ -18,15 +18,15 @@ credits: true
 
   The purpose of this collection is to combine the preservation of quilts with critical analysis and consideration for factors that have influenced them. This collection allows viewers to gain insight into what modern day quilt making looks like, how quilting has evolved, as well as what remains the same throughout a brief period of history. Although the exact creation dates of most items have been lost and not recorded for the majority of the collection, there is a clear visual indication of an increase in pattern complexity which is largely due to technological development that allows more complicated designs to be planned, made, and quilted faster and better then ever before. 
 
- 
+ &nbsp;
 
 ## About the Quilter
 
-<img align="left" img src= "/objects/VirigniaAdams.jpg" width="250" height="325" alt="image" />
+![Virginia Adams](/objects/VirigniaAdams.jpg)
   This collection features the work of creator Virginia Adams, who has been surrounded by quilting for the majority of her life. Having been exposed to quilting through her mother, who solely handmade her quilts, Virginia now continues this family tradition alongside her daughter, Cathy Naber, and grandchildren. Virginia's artistic work is largely inspired by family, and most items in the collection reflect this as they are either tied to family celebrations for particular holidays, special events, or were gifts passed onto members in her extended family. As Virginia celebrates more years of quilting she also continues to innovate and incorporates a variety of technology to aid her during the quilting process.  
 
 
-
+&nbsp;
 
 
 
